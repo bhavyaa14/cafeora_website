@@ -1,0 +1,300 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Document</title>
+
+    <!-- bs cdn -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-LN+7fdVzj6u52u30Kp6M/trliBMCMKTyK833zpbD+pXdCLuTusPj697FH4R/5mcr" crossorigin="anonymous">
+    <!-- bs js -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-ndDqU0Gzau9qJ1lfW4pNLlhNTkCfHzAVBReH9diLvGRem5+R9g2FzA8ZGN954O5Q"
+        crossorigin="anonymous"></script>
+    <!-- custom css link -->
+    <link rel="stylesheet" href="./style.css">
+    <!-- fontawesome cdn -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
+        integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+</head>
+
+<body>
+
+    <!-- navbar start -->
+
+    <nav class="navbar navbar-expand-lg">
+        <div class="container">
+            <a class="navbar-brand nav" href="#"><i class="fa-solid fa-mug-hot"></i><em>cafeora</em></a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNavDropdown"
+                aria-controls="navbarNavDropdown" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNavDropdown">
+                <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+                    <li class="nav-item">
+                        <a class="nav-link" aria-current="page" href="create_acct.html">Create Account</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="orders.html">Orders</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="purchase.html">Purchase</a>
+                    </li>
+
+                </ul>
+
+                <form class="d-flex" role="search">
+                    <a class="pro btn " href="cart.html"><i class="fa-solid fa-cart-shopping"></i>Cart<span
+                            class="pro badge text-bg-light">2</span></a>
+                    <a class="pro btn" href="user.html"><i class="fa-solid fa-circle-user"></i></a>
+                </form>
+            </div>
+    </nav>
+
+    <!-- navbar end -->
+
+    <!-- hero section start-->
+    <div class=hero>
+        <img src="./images/fI.jpeg" alt="" width="1600px" height="400px">
+        <p><i>“Where taste meets timeless moments.”</i></p>
+    </div>
+    <!-- hero section end -->
+
+    <h4 class="name text-center mt-5 "><i class="fa-solid fa-ice-cream"></i><em>Flavors of Cafeora</em></h4>
+
+    <!-- card section start -->
+    <div class="container mt-5  d-flex justify-content-center align-item-center ">
+        <div class="row">
+            <div class="box col-lg-3 col-md-4 col-6">
+                <div class="card" style="width: 18rem;">
+                    <img src="./images/coffee.jpeg" class="card-img" alt="...">
+                    <div class="card-body">
+                        <h5 class="card-title">Classic Cappuccino</h5>
+                        <h6>₹180</h6>
+                        <a href="classic_cappuccino.html" class="text-warning">View product details</a>
+                        <div class="mt-3">
+                            <a href="orders.html" class="btn btn-outline-dark ">Buy Now</a>
+                            <a href="cart.html" class=" btn btn-outline-dark ">Add To Cart</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="box col-lg-3 col-md-4 col-6 ">
+                <div class="card" style="width: 18rem;">
+                    <img src="./images/C2.jpeg" class="card-img" alt="...">
+                    <div class="card-body">
+                        <h5 class="card-title">Butter Croissant + Espresso</h5>
+                        <h6>₹400</h6>
+                        <a href="butter_croissant_with_espresso.html" class="text-warning">View product details</a>
+                        <div class="mt-3">
+                            <a href="orders.html" class="btn btn-outline-dark">Buy Now</a>
+                            <a href="cart.html" class="btn btn-outline-dark">Add To Cart</a>
+                            <span class="position-absolute top-0 end-0 badge rounded-pill bg-white text-dark">Combo
+                                Offer</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="box col-lg-3 col-md-4 col-6">
+                <div class="card" style="width: 18rem;">
+                    <img src="./images/img1.jpeg" class="card-img" alt="...">
+                    <div class="card-body">
+                        <h5 class="card-title">Choco Fudge Milkshake</h5>
+                        <h6>₹250</h6>
+                        <a href="choco_fudge_milkshake.html" class="text-warning">View product details</a>
+                        <div class="mt-3">
+                            <a href="orders.html" class="btn btn-outline-dark">Buy Now</a>
+                            <a href="cart.html" class="btn btn-outline-dark">Add To Cart</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="box col-lg-3 col-md-4 col-6">
+                <div class="card" style="width: 18rem;">
+                    <img src="./images/p21.jpeg" class="card-img" alt="...">
+                    <div class="card-body">
+                        <h5 class="card-title">Hazelnut Hot Chocolate</h5>
+                        <h6>₹230</h6>
+                        <a href="hazelnut_hot_chocolate.html" class="text-warning">View product details</a>
+                        <div class="mt-3">
+                            <a href="orders.html" class="btn btn-outline-dark">Buy Now</a>
+                            <a href="cart.html" class="btn btn-outline-dark">Add To Cart</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+
+    <div class="container mt-5  d-flex justify-content-center align-item-center ">
+        <div class="row">
+            <div class="box col-lg-3 col-md-4 col-6 ">
+                <div class="card" style="width: 18rem;">
+                    <img src="./images/img2.jpeg" class="card-img" alt="...">
+                    <div class="card-body">
+                        <h5 class="card-title">Double Chocolate Sundae </h5>
+                        <h6>₹500</h6>
+                        <a href="double_chocolate_sundae.html" class="text-warning">View product details</a>
+                        <div class="mt-3">
+                            <a href="orders.html" class="btn btn-outline-dark">Buy Now</a>
+                            <a href="cart.html" class="btn btn-outline-dark">Add To Cart</a>
+                            <span class="position-absolute top-0 end-0 badge rounded-pill bg-light text-dark"> Combo
+                                Offer
+                            </span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="box col-lg-3 col-md-4 col-6 ">
+                <div class="card" style="width: 18rem;">
+                    <img src="./images/p22.jpeg" class="card-img" alt="...">
+                    <div class="card-body">
+                        <h5 class="card-title">Chocolate Drizzle Pancakes</h5>
+                        <h6>₹220</h6>
+                        <a href="chocolate_drizzle_pancakes.html" class="text-warning">View product details</a>
+                        <div class="mt-3">
+                            <a href="orders.html" class="btn btn-outline-dark ">Buy Now</a>
+                            <a href="cart.html" class=" btn btn-outline-dark ">Add To Cart</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="box col-lg-3 col-md-4 col-6 ">
+                <div class="card" style="width: 18rem;">
+                    <img src="./images/p23.jpeg" class="card-img" alt="...">
+                    <div class="card-body">
+                        <h5 class="card-title">Molten Lava Cake</h5>
+                        <h6>₹300</h6>
+                        <a href="molten_lava_cake.html" class="text-warning">View product details</a>
+                        <div class="mt-3">
+                            <a href="orders.html" class="btn btn-outline-dark ">Buy Now</a>
+                            <a href="cart.html" class=" btn btn-outline-dark ">Add To Cart</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="box col-lg-3 col-md-4 col-6 ">
+                <div class="card" style="width: 18rem;">
+                    <img src="./images/p24.jpeg" class="card-img" alt="...">
+                    <div class="card-body">
+                        <h5 class="card-title">Brownie with Ice Cream</h5>
+                        <h6>₹320</h6>
+                        <a href="brownie_with_Ice_cream.html" class="text-warning">View product details</a>
+                        <div class="mt-3">
+                            <a href="orders.html" class="btn btn-outline-dark ">Buy Now</a>
+                            <a href="cart.html" class=" btn btn-outline-dark ">Add To Cart</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+
+    <div class="container mt-5  d-flex justify-content-center align-item-center ">
+        <div class="row">
+            <div class="box col-lg-3 col-md-4 col-6 ">
+                <div class="card" style="width: 18rem;">
+                    <img src="./images/p31.jpeg" class="card-img" alt="...">
+                    <div class="card-body">
+                        <h5 class="card-title">Strawberry Cloud Cake</h5>
+                        <h6>₹290</h6>
+                        <a href="strawberry_cloud_cake.html" class="text-warning">View product details</a>
+                        <div class="mt-3">
+                            <a href="orders.html" class="btn btn-outline-dark ">Buy Now</a>
+                            <a href="cart.html" class=" btn btn-outline-dark ">Add To Cart</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="box col-lg-3 col-md-4 col-6 ">
+                <div class="card" style="width: 18rem;">
+                    <img src="./images/p32.jpeg" class="card-img" alt="...">
+                    <div class="card-body">
+                        <h5 class="card-title">Coffee Bean Fudge</h5>
+                        <h6>₹210</h6>
+                        <a href="coffee_bean_fudge.html" class="text-warning">View product details</a>
+                        <div class="mt-3">
+                            <a href="orders.html" class="btn btn-outline-dark ">Buy Now</a>
+                            <a href="cart.html" class=" btn btn-outline-dark ">Add To Cart</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="box col-lg-3 col-md-4 col-6 ">
+                <div class="card" style="width: 18rem;">
+                    <img src="./images/p33.jpeg" class="card-img" alt="...">
+                    <div class="card-body">
+                        <h5 class="card-title">Fudge Layer Stack </h5>
+                        <h6>₹340</h6>
+                        <a href="fudge_layer_stack.html" class="text-warning">View product details</a>
+                        <div class="mt-3">
+                            <a href="orders.html" class="btn btn-outline-dark ">Buy Now</a>
+                            <a href="cart.html" class=" btn btn-outline-dark ">Add To Cart</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="box col-lg-3 col-md-4 col-6 ">
+                <div class="card" style="width: 18rem;">
+                    <img src="./images/p34.jpeg" class="card-img" alt="...">
+                    <div class="card-body">
+                        <h5 class="card-title">Tiramisu Deluxe </h5>
+                        <h6>₹370</h6>
+                        <a href="tiramisu_deluxe.html" class="text-warning">View product details</a>
+                        <div class="mt-3">
+                            <a href="orders.html" class="btn btn-outline-dark ">Buy Now</a>
+                            <a href="cart.html" class=" btn btn-outline-dark ">Add To Cart</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- card section end -->
+
+
+    <!-- footer start -->
+    <div class="footer text-center mt-5">
+        <h5><em>Cafeora</em></h5>
+        <p class="mb-2">"Serving the finest drinks & desserts with love and warmth."</p>
+
+        <div class="row justify-content-center align-item-center mb-3">
+            <div col-lg-3 col-md-4 col-6>
+                <h6>About Us</h6>
+                <p>Cafeora is your cozy corner for handcrafted coffees, rich desserts, and good vibes.</p>
+            </div>
+            <div col-lg-3 col-md-4 col-6>
+                <h6>Location</h6>
+                <p>123 Flavor Street, Calicut</p>
+            </div>
+        </div>
+        <div class="mb-3">
+            <a href="#" class="icon me-3"><i class="fa-brands fa-instagram"></i></a>
+            <a href="#" class="icon me-3"><i class="fa-brands fa-square-facebook"></i></a>
+            <a href="#" class="icon me-3"><i class="fa-brands fa-linkedin"></i></a>
+            <a href="#" class="icon me-3"><i class="fa-brands fa-twitter"></i></i></a>
+
+        </div>
+
+    </div>
+    <p class="foot text-white text-center"> © 2025 Cafeora All rights reserved.</p>
+
+    <!-- footer end -->
+
+</body>
+
+</html>

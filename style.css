@@ -1,0 +1,122 @@
+:root{
+--primary-color: #6366f1;
+    --secondary-color: #8b5cf6;
+    --accent-color: #06b6d4;
+    --dark-bg: #0f172a;
+    --card-bg: #1e293b;
+    --text-primary: #f8fafc;
+    --text-secondary: #94a3b8;
+    --gradient-1: linear-gradient(135deg, #6366f1 0%, #8b5cf6 100%);
+    --gradient-2: linear-gradient(135deg, #06b6d4 0%, #3b82f6 100%);
+
+}
+
+
+body {
+    background-color: rgb(45, 5, 5);
+    width: 1600px;
+    height: 100vh;
+    position: absolute;
+   
+}
+
+nav {
+    background-color: beige;
+    border-bottom: 1px solid var(--text-secondary);
+}
+
+.container>a {
+    color:rgb(45, 6, 6);
+}
+
+.nav-item>a {
+    color: black;
+}
+.nav-item>a:hover{
+    color: rgb(45, 6, 6);
+}
+
+.hero{
+    color:rgb(45, 6, 6);
+    text-align: center;
+    background-color: beige;
+}
+
+.card-img{
+    width: 286px;
+    height: 300px;
+    justify-content: space-evenly;
+}
+
+.box:hover {
+    transform: scale(1.02);
+
+    
+}
+.name{
+   color: var(--text-primary); 
+}
+.icons {
+    color: var(--text-primary);
+}
+
+.footer{
+    background-color: beige;
+    color: rgb(45, 6, 6);
+}
+
+.icon{
+        color: rgb(45, 6, 6);
+}
+
+
+.signup{
+    color:rgb(45, 6, 6);
+    background-color: rgb(236, 194, 135);
+    width: 500px;
+    height: 600px;
+}
+
+.button{
+    background-color: rgb(45, 6, 6);
+}
+
+.full{
+    background-color: rgb(45, 6, 6);
+}
+
+.text{
+        color: rgb(45, 6, 6);
+}
+
+.login{
+        color: rgb(45, 6, 6);
+}
+
+.acct{
+    color: #1e293b;
+}
+
+.btnbox{
+    color:rgb(45, 6, 6) ;
+}
+
+.order{
+    color: beige;
+    background-color: rgb(45, 6, 6);
+
+
+}
+
+.card-title{
+        color:rgb(45, 6, 6) ;
+
+}
+
+.pro:hover{
+    color:rgb(45, 6, 6) ;
+  
+}
+
+
+
